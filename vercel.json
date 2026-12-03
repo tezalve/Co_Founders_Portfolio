@@ -1,45 +1,84 @@
 {
-  "cleanUrls": true,
   "rewrites": [
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "estiaq.mazeventuresltd.com"
         }
       ],
-      "destination": "/estiaq/:path*"
+      "destination": "/estiaq/index.html"
     },
     {
-      "source": "/:path*",
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "estiaq.mazeventuresltd.com"
+        }
+      ],
+      "destination": "/estiaq/:path+"
+    },
+    {
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "zahidul.mazeventuresltd.com"
         }
       ],
-      "destination": "/zahidul/:path*"
+      "destination": "/zahidul/index.html"
     },
     {
-      "source": "/:path*",
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "zahidul.mazeventuresltd.com"
+        }
+      ],
+      "destination": "/zahidul/:path+"
+    },
+    {
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "abu-abdullah.mazeventuresltd.com"
         }
       ],
-      "destination": "/abu-abdullah/:path*"
+      "destination": "/abu-abdullah/index.html"
     },
     {
-      "source": "/:path*",
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "abu-abdullah.mazeventuresltd.com"
+        }
+      ],
+      "destination": "/abu-abdullah/:path+"
+    },
+    {
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "abdullah.mazeventuresltd.com"
         }
       ],
-      "destination": "/mamun/:path*"
+      "destination": "/mamun/index.html"
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "abdullah.mazeventuresltd.com"
+        }
+      ],
+      "destination": "/mamun/:path+"
     }
   ]
 }
