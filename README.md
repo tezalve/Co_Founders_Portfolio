@@ -1,6 +1,6 @@
-# Co-founders portfolio
+# Co-founders portfolio (MAZE Group)
 
-One Vercel project serves all four portfolio pages. `vercel.json` sends each subdomain to its folder:
+One Vercel project serves all four people. `vercel.json` sends each subdomain to its folder:
 
 | Address | Folder |
 |---|---|
@@ -9,13 +9,16 @@ One Vercel project serves all four portfolio pages. `vercel.json` sends each sub
 | abu-abdullah.mazeventuresltd.com | abu-abdullah/ |
 | abdullah.mazeventuresltd.com | mamun/ |
 
-Before the subdomains are connected, preview at `<project>.vercel.app/estiaq` and so on.
+Each folder has three pages:
+
+- `index.html`: MAZE Group start page with the person's positions
+- `ventures.html`: Maze Ventures portfolio (Maze Ventures site style)
+- `sourcing.html`: MAZE Sourcing portfolio (MAZE Sourcing site style)
+
+Shared logos and sketches are in each folder's `assets/`. The portrait is `photo.jpg`.
 
 ## Updating
-Double-click `deploy.bat`. It runs git add, commit and push, and Vercel redeploys automatically.
-
-## Photos
-Put a portrait named `photo.jpg` (4:5 works best) in each person's folder. Until then the page shows initials.
+Double-click `deploy.bat`. Vercel redeploys automatically.
 
 ## Still to fill in
-Email (all except Estiaq) and phone (all).
+Email: Zahidul, Abu Abdullah, Abdullah Al Mamun (Maze Ventures pages). Phone: Estiaq, Abdullah Al Mamun.
