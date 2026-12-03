@@ -1,12 +1,21 @@
 # Co-founders portfolio
 
-One folder per director. Each folder is its own Vercel project (set the project's Root Directory to the folder name).
+One Vercel project serves all four portfolio pages. `vercel.json` sends each subdomain to its folder:
 
-- estiaq/
-- zahidul/
-- abu-abdullah/
-- mamun/
+| Address | Folder |
+|---|---|
+| estiaq.mazeventuresltd.com | estiaq/ |
+| zahidul.mazeventuresltd.com | zahidul/ |
+| abu-abdullah.mazeventuresltd.com | abu-abdullah/ |
+| mamun.mazeventuresltd.com | mamun/ |
 
-To add a photo, put a portrait named `photo.jpg` in that person's folder (4:5 portrait works best). Until then the page shows the person's initials.
+Before the subdomains are connected, preview at `<project>.vercel.app/estiaq` and so on.
 
-Placeholders still to fill in: email (all except Estiaq) and phone (all).
+## Updating
+Double-click `deploy.bat`. It runs git add, commit and push, and Vercel redeploys automatically.
+
+## Photos
+Put a portrait named `photo.jpg` (4:5 works best) in each person's folder. Until then the page shows initials.
+
+## Still to fill in
+Email (all except Estiaq) and phone (all).

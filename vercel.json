@@ -1,0 +1,45 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "estiaq.mazeventuresltd.com"
+        }
+      ],
+      "destination": "/estiaq/:path*"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "zahidul.mazeventuresltd.com"
+        }
+      ],
+      "destination": "/zahidul/:path*"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "abu-abdullah.mazeventuresltd.com"
+        }
+      ],
+      "destination": "/abu-abdullah/:path*"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "mamun.mazeventuresltd.com"
+        }
+      ],
+      "destination": "/mamun/:path*"
+    }
+  ]
+}
