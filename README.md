@@ -7,7 +7,7 @@ One Vercel project serves all four portfolio pages. `vercel.json` sends each sub
 | estiaq.mazeventuresltd.com | estiaq/ |
 | zahidul.mazeventuresltd.com | zahidul/ |
 | abu-abdullah.mazeventuresltd.com | abu-abdullah/ |
-| mamun.mazeventuresltd.com | mamun/ |
+| abdullah.mazeventuresltd.com | mamun/ |
 
 Before the subdomains are connected, preview at `<project>.vercel.app/estiaq` and so on.
 

@@ -36,7 +36,7 @@
       "has": [
         {
           "type": "host",
-          "value": "mamun.mazeventuresltd.com"
+          "value": "abdullah.mazeventuresltd.com"
         }
       ],
       "destination": "/mamun/:path*"
