@@ -34,9 +34,9 @@ h1{font-weight:300;font-size:clamp(40px,5.4vw,70px);line-height:1.02;letter-spac
 .cards{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:24px}
 .pos{display:flex;flex-direction:column;min-height:220px;padding:24px 28px;position:relative;overflow:hidden;border-radius:2px;transition:transform .35s ease,box-shadow .35s ease}
 .pos:hover{transform:translateY(-6px);box-shadow:0 30px 60px -28px rgba(0,0,0,.9)}
-.pos .logo{height:38px;width:auto;object-fit:contain;object-position:left center;align-self:flex-start;margin-bottom:auto;position:relative;z-index:1}
-.pos .role{margin-top:22px;position:relative;z-index:1}
-.go{margin-top:14px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;display:inline-flex;gap:10px;align-items:center}
+.pos .logo{height:38px;width:auto;object-fit:contain;object-position:left center;align-self:flex-start;position:relative;z-index:1}
+.pos .role{margin-top:22px;position:relative;z-index:1;flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.go{margin-top:auto;padding-top:14px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;display:inline-flex;gap:10px;align-items:center}
 .go i{font-style:normal;transition:transform .3s}
 .pos:hover .go i{transform:translateX(6px)}
 /* Maze Ventures card */
@@ -100,7 +100,7 @@ footer small{color:#5f5e5a;font-size:12px;letter-spacing:.06em}
       </div>
     </a>
     <a class="pos ms" href="sourcing.html">
-      <img class="logo" src="assets/ms-logo.png" alt="MAZE Sourcing">
+      <img class="logo" src="assets/ms-logo-notag.png" alt="MAZE Sourcing">
       <div class="role">
         <p class="co">MAZE Sourcing · Apparel</p>
         <h2>Chief Executive Officer</h2>
