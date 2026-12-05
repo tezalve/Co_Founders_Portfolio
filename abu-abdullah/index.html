@@ -7,116 +7,111 @@
 <meta name="description" content="Abu Abdullah: Chairman of Maze Ventures Limited and Chief Business Officer of MAZE Sourcing.">
 <link rel="icon" href="assets/mv-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=DM+Sans:wght@400;500&family=Playfair+Display:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#18181a;--mute:#6a6a70;--line:#dcdcd8;--bg:#f5f4f1}
-body{background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
-.top{padding:28px 0;border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;justify-content:space-between;align-items:center}
-.group{font-family:"Montserrat",sans-serif;font-weight:600;letter-spacing:.42em;font-size:15px}
-.group small{font-weight:400;letter-spacing:.3em;color:var(--mute);margin-left:.4em}
-.top nav a{font-size:13px;color:var(--mute);text-decoration:none;letter-spacing:.08em;text-transform:uppercase}
-.top nav a:hover{color:var(--ink)}
-.intro{padding:80px 0 64px}
-.intro .wrap{display:grid;grid-template-columns:280px 1fr;gap:64px;align-items:center}
-.photo{width:280px;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#2b2b2e;position:relative}
-.photo img{width:100%;height:100%;object-fit:cover}
-.eyebrow{font-family:"Montserrat",sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
-h1{font-family:"Montserrat",sans-serif;font-weight:300;font-size:clamp(40px,5.4vw,66px);line-height:1.05;letter-spacing:-.01em;margin-bottom:20px}
-.lead{font-size:19px;color:#3d3d42;max-width:560px}
-.label{font-family:"Montserrat",sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);margin:0 0 22px}
-.positions{padding:0 0 88px}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.pos{display:flex;flex-direction:column;min-height:420px;padding:40px;text-decoration:none;position:relative;overflow:hidden;transition:transform .35s ease,box-shadow .35s ease}
-.pos:hover{transform:translateY(-6px);box-shadow:0 24px 48px -24px rgba(0,0,0,.45)}
-.pos .logo{height:46px;width:auto;align-self:flex-start;margin-bottom:auto}
-.pos .role{margin-top:56px}
-.pos .go{margin-top:28px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;display:inline-flex;gap:10px;align-items:center}
-.pos .go i{font-style:normal;transition:transform .3s}
-.pos:hover .go i{transform:translateX(6px)}
-/* Maze Ventures card */
-.mv{background:#1a1a1c;color:#fff}
-.mv::after{content:"";position:absolute;inset:auto 0 0 0;height:46%;background:url(assets/hero-sketch.webp) right bottom/cover no-repeat;opacity:.14;filter:invert(1);pointer-events:none}
-.mv .co{font-family:"Montserrat",sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#a9a9b0}
-.mv h2{font-family:"Montserrat",sans-serif;font-weight:300;font-size:40px;line-height:1.1;margin:10px 0 14px}
-.mv .bar{width:42px;height:2px;background:#B8262D;margin-bottom:16px}
-.mv p{color:#cfcfd4;max-width:420px;position:relative;z-index:1}
-.mv .go{color:#fff;position:relative;z-index:1}
-/* MAZE Sourcing card */
-.ms{background:#f5f0ea;color:#2c2218;border:1px solid #e8e0d6}
-.ms .co{font-family:"Inter",sans-serif;font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:#8b0000;display:flex;align-items:center;gap:12px}
-.ms .co::before{content:"";width:28px;height:1px;background:#8b0000}
-.ms h2{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:40px;line-height:1.12;margin:12px 0 14px}
-.ms p{font-family:"Inter",sans-serif;font-size:15px;color:#6b6058;max-width:420px}
-.ms .go{font-family:"Inter",sans-serif;font-weight:500;color:#2c2218}
-.ms .logo{height:64px}
-footer{border-top:1px solid var(--line);padding:36px 0}
-footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
-.links{display:flex;gap:28px;flex-wrap:wrap}
-.links a,.links div{text-decoration:none;font-size:14px}
-.links span{color:var(--mute);margin-right:8px}
-.links .todo b{color:#a3a3a8;font-weight:400;font-style:italic}
-footer small{color:var(--mute);font-size:13px}
-@media(max-width:860px){
-  .intro{padding:48px 0}
-  .intro .wrap{grid-template-columns:1fr;gap:32px}
-  .photo{width:180px}
-  .cards{grid-template-columns:1fr}
-  .pos{min-height:340px;padding:30px}
-  .mv h2,.ms h2{font-size:32px}
+:root{--bg:#0d0d0e;--panel:#151516;--ink:#f2f1ee;--mute:#8d8c88;--line:#2a2a2c;--mv:#B8262D;--ms:#c9b293}
+html,body{min-height:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(circle at 85% 0%,#1d1d20 0%,transparent 45%)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.top{padding:34px 0}
+.top .wrap{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:16px}
+.brand img{height:26px;width:auto}
+.brand span{font-size:12px;font-weight:500;letter-spacing:.55em;color:var(--mute);padding-left:16px;border-left:1px solid var(--line)}
+.top a.c{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.top a.c:hover{color:var(--ink)}
+main .wrap{display:grid;grid-template-columns:400px 1fr;gap:80px;align-items:center;padding-top:40px;padding-bottom:90px}
+.portrait{position:relative;aspect-ratio:4/5;overflow:hidden;background:#222}
+.portrait img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .6s ease,transform .8s ease}
+.portrait:hover img{filter:none;transform:scale(1.03)}
+.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(13,13,14,.85))}
+.portrait figcaption{position:absolute;left:22px;bottom:18px;z-index:1;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#cfcfcb}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--mute);margin-bottom:20px}
+h1{font-weight:300;font-size:clamp(42px,5.6vw,76px);line-height:1;letter-spacing:-.025em;margin-bottom:24px}
+.intro{font-size:18px;color:#b9b8b3;max-width:540px;margin-bottom:56px}
+.label{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.pos{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:18px;padding:26px 22px 26px 0;border-top:1px solid var(--line);position:relative;transition:background .35s,padding .35s}
+.pos:last-child{border-bottom:1px solid var(--line)}
+.pos::before{content:"";position:absolute;left:-24px;top:0;bottom:0;width:3px;background:var(--accent);transform:scaleY(0);transition:transform .35s ease}
+.pos:hover{background:#ffffff06;padding-left:14px}
+.pos:hover::before{transform:scaleY(1)}
+.pos.mv{--accent:var(--mv)}
+.pos.ms{--accent:var(--ms)}
+.num{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.co{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+.co img{height:16px;width:auto;opacity:.9}
+.ms .co img{filter:brightness(0) invert(1);height:20px}
+.role{font-size:clamp(22px,2.4vw,30px);font-weight:400;letter-spacing:-.01em}
+.brief{font-size:14px;color:var(--mute);margin-top:4px;max-width:480px}
+.arrow{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:18px;transition:.35s}
+.pos:hover .arrow{background:var(--accent);border-color:var(--accent);color:#fff}
+.ms:hover .arrow{color:#1a1209}
+footer{border-top:1px solid var(--line);padding:30px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.links{display:flex;gap:34px;flex-wrap:wrap;font-size:14px}
+.links span{display:block;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.links a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.links .todo{color:#5f5e5a;font-style:italic}
+footer small{color:#5f5e5a;font-size:12px;letter-spacing:.06em}
+@media(max-width:900px){
+  main .wrap{grid-template-columns:1fr;gap:40px;padding-top:10px}
+  .portrait{width:min(320px,100%)}
+  .pos{grid-template-columns:32px 1fr auto;padding-right:0}
+  .pos::before{left:-14px}
+  .pos:hover{padding-left:0}
+  .arrow{width:38px;height:38px}
+  .brand span{letter-spacing:.4em}
+  .top a.c{display:none}
 }
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <div class="group">MAZE<small>GROUP</small></div>
-  <nav><a href="#contact">Contact</a></nav>
+  <div class="brand"><img src="assets/maze-light.png" alt="MAZE"><span>GROUP</span></div>
+  <a class="c" href="#contact">Contact</a>
 </div></header>
 
-<section class="intro"><div class="wrap">
-  <div class="photo"><img src="photo.jpg" alt="Portrait of Abu Abdullah"></div>
+<main><div class="wrap">
+  <figure class="portrait">
+    <img src="photo.jpg" alt="Portrait of Abu Abdullah">
+    <figcaption>MAZE Group</figcaption>
+  </figure>
   <div>
-    <p class="eyebrow">MAZE Group · Leadership</p>
+    <p class="eyebrow">Leadership</p>
     <h1>Abu Abdullah</h1>
-    <p class="lead">An entrepreneur who has built in Dhaka&#x27;s real estate market and now leads partnerships and growth in apparel sourcing.</p>
-  </div>
-</div></section>
-
-<section class="positions"><div class="wrap">
-  <p class="label">Positions held</p>
-  <div class="cards">
+    <p class="intro">An entrepreneur who has built in Dhaka&#x27;s real estate market and now leads partnerships and growth in apparel sourcing.</p>
+    <p class="label">Positions</p>
     <a class="pos mv" href="ventures.html">
-      <img class="logo" src="assets/mv-wordmark-light.png" alt="Maze Ventures Limited">
-      <div class="role">
-        <p class="co">Maze Ventures Limited · Real estate</p>
-        <h2>Chairman</h2>
-        <div class="bar"></div>
-        <p>Chairs Maze Ventures, drawing on a completed building project in Uttara Sector 12.</p>
-        <span class="go">View portfolio <i>→</i></span>
+      <span class="num">01</span>
+      <div>
+        <p class="co"><img src="assets/mv-mark-light.png" alt="">Maze Ventures Limited</p>
+        <p class="role">Chairman</p>
+        <p class="brief">Chairs Maze Ventures, drawing on a completed building project in Uttara Sector 12.</p>
       </div>
+      <span class="arrow">→</span>
     </a>
     <a class="pos ms" href="sourcing.html">
-      <img class="logo" src="assets/ms-logo.png" alt="MAZE Sourcing">
-      <div class="role">
-        <p class="co">MAZE Sourcing · Apparel</p>
-        <h2>Chief Business Officer</h2>
-        <p>Builds partnerships and new business for MAZE Sourcing&#x27;s apparel programs.</p>
-        <span class="go">View portfolio <i>→</i></span>
+      <span class="num">02</span>
+      <div>
+        <p class="co"><img src="assets/ms-logo.png" alt="">MAZE Sourcing</p>
+        <p class="role">Chief Business Officer</p>
+        <p class="brief">Builds partnerships and new business for MAZE Sourcing&#x27;s apparel programs.</p>
       </div>
+      <span class="arrow">→</span>
     </a>
   </div>
-</div></section>
+</div></main>
 
 <footer id="contact"><div class="wrap">
   <div class="links">
-<a class="" href="https://www.linkedin.com/in/abu-abdullah-93b43b383" target="_blank" rel="noopener"><span>LinkedIn</span><b>View profile</b></a>
-<div class=" todo"><span>Email</span><b>[email to be added]</b></div>
-<a class="" href="tel:+8801766117338"><span>Phone</span><b>+880 1766-117338</b></a>
+      <a href="https://www.linkedin.com/in/abu-abdullah-93b43b383" target="_blank" rel="noopener"><span>LinkedIn</span>View profile</a>
+      <div class="todo"><span>Email</span>[email to be added]</div>
+      <a href="tel:+8801766117338"><span>Phone</span>+880 1766-117338</a>
   </div>
-  <small>© <script>document.write(new Date().getFullYear())</script> Abu Abdullah · MAZE Group</small>
+  <small>© <script>document.write(new Date().getFullYear())</script> MAZE Group</small>
 </div></footer>
 </body>
 </html>
