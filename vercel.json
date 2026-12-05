@@ -25,7 +25,7 @@
       "has": [
         {
           "type": "host",
-          "value": "zahidul.mazeventuresltd.com"
+          "value": "zahid.mazeventuresltd.com"
         }
       ],
       "destination": "/zahidul/index.html"
@@ -35,7 +35,7 @@
       "has": [
         {
           "type": "host",
-          "value": "zahidul.mazeventuresltd.com"
+          "value": "zahid.mazeventuresltd.com"
         }
       ],
       "destination": "/zahidul/:path+"

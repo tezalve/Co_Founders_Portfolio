@@ -5,7 +5,7 @@ One Vercel project serves all four people. `vercel.json` sends each subdomain to
 | Address | Folder |
 |---|---|
 | estiaq.mazeventuresltd.com | estiaq/ |
-| zahidul.mazeventuresltd.com | zahidul/ |
+| zahid.mazeventuresltd.com | zahidul/ |
 | abu-abdullah.mazeventuresltd.com | abu-abdullah/ |
 | abdullah.mazeventuresltd.com | mamun/ |
 
@@ -21,4 +21,4 @@ Shared logos and sketches are in each folder's `assets/`. The portrait is `photo
 Double-click `deploy.bat`. Vercel redeploys automatically.
 
 ## Still to fill in
-Email: Zahidul, Abu Abdullah, Abdullah Al Mamun (Maze Ventures pages). Phone: Estiaq, Abdullah Al Mamun.
+Email: Zahid, Abu Abdullah, Abdullah Al Mamun (Maze Ventures pages). Phone: Estiaq, Abdullah Al Mamun.
